@@ -1,5 +1,7 @@
 # Welcome to the WaterLogg for Wear wiki!
 
+![WaterLogg for Wear lets you update your Fitbit profile with Android Wear using voice commands or a list of tappable values](https://dl.dropboxusercontent.com/u/12019700/glass-dev/tester-images/waterloggforwear-screencap.png) ![WaterLogg for Wear notifies you when you've successfully updated your Fitbit profile](https://dl.dropboxusercontent.com/u/12019700/glass-dev/tester-images/waterloggforwear-confirm.png)
+
 ### v.1.0 stable release
 I've been jamming on the main feature set and UI elements, and it's now stable, so I've frozen the code for the v.1.0 release. That said, this is still a debug build, but you can clone the repo and build the app in Android Studio on your own and deploy it to your own devices. 
 
