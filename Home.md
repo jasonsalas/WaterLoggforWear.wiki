@@ -6,9 +6,10 @@ I've been jamming on the main feature set and UI elements, and it's now stable, 
 ### OAuth credentials & HTTP requests 
 This particular approach also uses the [Temboo Library for Fitbit](https://temboo.com/library/Library/Fitbit/), with the OAuth 1.0 credentials used by Fitbit and HTTP requests to the Fitbit API handled by Temboo. You could rebuild this using the more traditional approach and embed the authorization URL in a WebView on the handheld device to grant access to WaterLogg for Wear and handle the networking yourself, but I opted for the path of least resistance.
 
-### Bug
-There was an initial bug with the Message API not unlike that reported by [Philipp Adam on StackOverflow](http://stackoverflow.com/questions/26911367/android-wearablelistenerservice-has-to-be-called-twice-to-receive-message/27759639) that prevented the message from being sent from the wearable to the handheld, but it's been fixed by *increasing the connection timeout*.
+### Message API Bug
+There was an initial bug with the receiver service on the handheld not unlike that reported by [Philipp Adam on StackOverflow](http://stackoverflow.com/questions/26911367/android-wearablelistenerservice-has-to-be-called-twice-to-receive-message/27759639). The glitch prevented the message sent from the wearable to the handheld from being handled, such that the _onMessageReceived()_ method only fired every 2nd, 3rd, 4th...Nth time. It's been fixed by *increasing the connection timeout*.
 
+### Roadmap
 I've got a lot more ideas about how to extend this service, while still keeping the goal of microinteractions in mind. I'd love to hear your feedback!
 
 ---
