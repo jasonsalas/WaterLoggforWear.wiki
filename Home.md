@@ -1,4 +1,4 @@
-Welcome to the WaterLoggforWear 1.0 wiki!
+# Welcome to the WaterLoggforWear 1.0 wiki!
 
 ### Codebase now stable
 I've been jamming on the main feature set and UI elements, and it's now stable, so I've frozen the code for the v.1.0 release. That said, this is still a debug build, but you can clone the repo and build the app in Android Studio on your own and deploy it to your own devices. 
