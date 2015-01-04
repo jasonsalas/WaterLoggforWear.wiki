@@ -3,7 +3,7 @@
 ![WaterLogg for Wear lets you update your Fitbit profile with Android Wear using voice commands or a list of tappable values](https://dl.dropboxusercontent.com/u/12019700/glass-dev/tester-images/waterloggforwear-screencap.png) ![WaterLogg for Wear notifies you when you've successfully updated your Fitbit profile](https://dl.dropboxusercontent.com/u/12019700/glass-dev/tester-images/waterloggforwear-confirm.png)
 
 ### v.1.0 stable release
-I've been jamming on the main feature set and UI elements, and it's now stable, so I've frozen the code for the v.1.0 release. That said, this is still a debug build, but you can clone the repo and build the app in Android Studio on your own and deploy it to your own devices. 
+I've been jamming on the main feature set and UI elements, and it's now stable, so I've frozen the code for the v.1.0 release. That said, this is still a debug build, but you can clone the repo and build the app in Android Studio on your own and deploy it to your own devices. (Because it's not a built app yet, make sure to deploy the "mobile" module to your smartphone and the "wear" module to your smartwatch.)
 
 ### OAuth credentials & HTTP requests 
 This particular approach also uses the [Temboo Library for Fitbit](https://temboo.com/library/Library/Fitbit/), with the OAuth 1.0 credentials used by Fitbit and HTTP requests to the Fitbit API handled by Temboo. You could rebuild this using the more traditional approach and embed the authorization URL in a WebView on the handheld device to grant access to WaterLogg for Wear and handle the networking yourself, but I opted for the path of least resistance.
